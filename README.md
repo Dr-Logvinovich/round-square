@@ -8,6 +8,26 @@
 [![ResearchGate DOI](https://img.shields.io/badge/ResearchGate_DOI-10.13140%2FRG.2.2.14330.25288-00ccbb.svg)](https://doi.org/10.13140/RG.2.2.14330.25288)
 [![Lean 4 Kernel](https://img.shields.io/badge/Lean_4-Zero_Axioms_%7C_Zero_Sorry-brightgreen.svg)](https://live.lean-lang.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Live Interactive Studio](https://img.shields.io/badge/Live_Studio-v2.3_%7C_20%2F20_PASS-e11d48.svg)](https://dr-logvinovich.github.io/round-square/)
+
+---
+
+## Interactive Web Studio (`index.html` — v2.3, Zero-RNG, 20/20 Browser Self-Test)
+
+[![Logvinovich Dichotomy & Clay Zugzwang Studio v2.3](scren_ym.png)](https://dr-logvinovich.github.io/round-square/)
+
+**Launch Live in Browser (Zero Install):** [**English (EN)**](https://dr-logvinovich.github.io/round-square/) · [**Русский (RU)**](https://dr-logvinovich.github.io/round-square/?lang=ru) · **Offline:** double-click [`index.html`](index.html)
+
+A single self-contained HTML5/Canvas studio (**zero external libraries**, **zero RNG**, synchronous **FIPS 180-4 SHA-256** ledger passing **20/20 runtime checks**, bilingual **EN ↔ RU**, **6-act guided Demo Tour**, and **PNG / JSON export**) uniting [`Logvinovich_v21.pdf`](Logvinovich_v21.pdf), [`YM_V5.pdf`](YM_V5.pdf), and [`RoundSquare_v21.lean`](RoundSquare_v21.lean) in six interactive modules:
+
+1. **I. $`\mathbb{R}^4`$ Collapse & Clay Zugzwang Board:** Live 60 FPS spacetime fracture scene driven by the mass-gap tension slider $`\Delta \in [0, 1]`$ (visualizing simultaneous breakdown of `OS2`, `W0`, `W3`, `W4`, and `Wick` inside $`\mathcal{C}^-_{\mathbb{R}^4}`$), interactive 6-move Clay Zugzwang board (Table 2, Blocks K–M), Round-Square compatibility simulator, 8-step causal collapse spine, and live 4-method synthesis plate (Methods I–IV).
+2. **II. Two-Sided IR–UV Pincer (`RGZ + OZ + All-ξ A₄`):** Interactive sliders for $`(M^2, m^2, 2Ng^2\gamma^4)`$ including the pointwise-vs-spectral positivity trap at $`(4, 0.1, \lambda^4 = 1)`$ ($`S_2(\tau) > 0`$ everywhere while $`c_+ = +1.0237, c_- = -0.0114`$), paired with the Oehme–Zimmermann UV exponent $`\delta(\xi) = (13 - 3\xi)/22`$ and exact Bernstein–Widder $`S_{44}(\tau, k)`$ curves for all $`\xi \in \mathbb{R}`$ and $`c_T \in \mathbb{R}`$ (with contact-shifted Proca sharpness witness).
+3. **III. Audit of 8 Upper-Exit Closures & $`\chi_t > 0`$ Contact-Term Lab:** Clickable audit board for all 8 closure attempts (Conditional Inevitability, Thm. 15.2), live $`C(x) = c_0\delta^{(4)}(x) - b\Delta_m(x)`$ calculator with rank-1 `OS2` Gram eigenvalue readout, and the $`\beta`$-sign discriminator table ($`\varphi^4_4`$ vs. $`\mathrm{Gross\text{--}Neveu}_2`$ vs. $`\mathrm{YM}_4`$).
+4. **IV. Peano–Archimedes Squeeze, Finite-Rank Schur Trap & Pell $`\sqrt{2}`$:** Interactive sliders for rational gap $`\Delta = p/q`$, Schur conditioning rank $`N`$, and exact dilations $`2^{-n}E_0`$ (Lemma 5.5), plus an exact `BigInt` Pell table ($`p_n^2 = 2q_n^2 + 1`$, $`p_n/q_n \downarrow \sqrt{2} \notin \mathbb{Q}`$) showing strict separation (`HasPositiveRationalGap ⊋ HasExactRationalSpectralGap`) and *Modes $`\neq`$ Energies*.
+5. **V. Automatic Compact Gap ($`M_{\mathrm{tot}} = S^4 \times T^3`$) & Logvinovich Field $`K = \mathbb{Q}(\sqrt{2}, \sqrt{3}, \sqrt{5})`$:** Interactive 4-route automatic gap breakdown (compact resolvent, Cheeger inradius scale $`r = \lambda_\infty/2`$, Lichnerowicz–Weitzenböck $`R > 0`$, prime knot $`T(103,3)`$ of genus $`g = 102`$ + Elitzur Fock lift), live $`K`$-triangle & confinement ladder canvas, subfield-dependent $`\sqrt{13} \notin K`$ cascade wall switcher, and explicit Bridge A (Connes) vs. Bridge B (open Clay continuum limit) separation.
+6. **VI. Lean 4 Kernel Ledger (224 Checks) & Anti-Overclaim Firewall:** Searchable section-by-section Lean 4 crosswalk summing dynamically to **224 checks** (`114 + 29 CI + 81 Blocks A–M`, `0 sorry`, `0 custom axioms`), clickable 3 legitimate referee positions (Thm. 10.4), normative scope ledger, and live 20/20 SHA-256 browser test table.
+
+---
 
 > **READ FIRST — POSITION, CORRECTIONS, AND THE EXACT FRONTIER (AUDITED EDITION v21)**
 >
@@ -32,6 +52,7 @@
 > * **Primary Audited Monograph (v21):** [`Logvinovich_v21.pdf`](Logvinovich_v21.pdf) (LaTeX source: [`Logvinovich_v21.tex`](Logvinovich_v21.tex), 56 pages)
 > * **Extended Lean 4 Artifact (v21/v25):** [`RoundSquare_v21.lean`](RoundSquare_v21.lean) (47 Sections, **224 `#print axioms` checks**: Sections 1–34 GitHub-CI confirmed [143 checks]; **all Sections 1–47 [Blocks A–M, all 224 checks] kernel-confirmed on Lean `v4.37.0-rc1`** with **0 `sorry`**, **0 `axiom`**, **0 `Classical.choice`**, **0 `propext`**, **0 `Quot.sound`**; §35–47 queued for GitHub Actions CI gating)
 > * **Historical Priority Baseline & Companion Preprint:** [`RoundSquare.lean`](RoundSquare.lean) (Sections 1–31, 3,705 lines, 74 `#print axioms` checks, CI confirmed) & [`YM_V5.pdf`](YM_V5.pdf) (compact constructible manifold $`M_{\mathrm{tot}} = S^4 \times T^3`$, 38 pages, 14 figures, DOI `10.5281/zenodo.22674891`)
+> * **Interactive Web Studio (v2.3):** [`index.html`](index.html) ([Live EN](https://dr-logvinovich.github.io/round-square/) · [Live RU](https://dr-logvinovich.github.io/round-square/?lang=ru), Zero-RNG, **20/20 SHA-256 browser self-tests PASS**, 6 interactive modules + 6-act Demo Tour)
 
 ---
 
@@ -56,6 +77,7 @@ In **Sections 45–47 (`clay_zugzwang_master`, `clay_zugzwang_master_v2`, `canon
 
 | File | Role & Content | Formal / Build Status |
 | :--- | :--- | :--- |
+| **[`index.html`](index.html)** | **Logvinovich Dichotomy & Clay Zugzwang Studio v2.3 (Interactive Web Lab).** Self-contained HTML5/Canvas studio ([Live EN](https://dr-logvinovich.github.io/round-square/) · [Live RU](https://dr-logvinovich.github.io/round-square/?lang=ru)) visualizing the $`\mathbb{R}^4`$ collapse, Clay Zugzwang board, IR–UV gluon pincer, 8 upper-exit audits, Pell/Schur obstructions, compact $`S^4 \times T^3`$ gap over $`K = \mathbb{Q}(\sqrt{2},\sqrt{3},\sqrt{5})`$, and 224 Lean 4 checks. | Zero-RNG · **20/20 Runtime Self-Test PASS** (SHA-256) · Preview: [`scren_ym.png`](scren_ym.png) |
 | **[`Logvinovich_v21.pdf`](Logvinovich_v21.pdf)** | **The Logvinovich Dichotomy on $`\mathbb{R}^4`$ (Audited Edition v21).** Complete monograph presenting the 8 class-free theorems, 5 class-free propositions, Logvinovich Dichotomy (D1–D5), audit of 8 upper-exit closure attempts, Conditional Inevitability Theorem, No Free Reformulation Theorem, and Kernel Self-Audit (C1–C7). | Compiled from [`Logvinovich_v21.tex`](Logvinovich_v21.tex) (56 pages) |
 | **[`RoundSquare_v21.lean`](RoundSquare_v21.lean)** | **Extended Lean 4 Formalization (Sections 1–47, 224 `#print axioms` checks).** Core negative resolution (§1–31) + audited upgrades (§32–34) + extension Blocks A–M (§35–47, including disjunctive $`\mathbf{H2}^-`$, Schur/Sonin comparison, Pell $`\Delta = \sqrt{2}`$ strict separation, Oehme–Zimmermann IR–UV pincer, complete-monotonicity all-$`\xi`$ $`A_4`$ classification + shifted-Proca sharpness, exact dilation exclusion, arbitrary null sequences, `ClayZugzwangMasterV2`, and `CanonicalApparatusBlindness`). | **§1–34 (143 checks):** GitHub-CI confirmed (`0 sorry`, `0 axiom`, `Init` only)<br>**§1–47 (Blocks A–M, all 224 checks):** Kernel-confirmed on Lean `v4.37.0-rc1` (`live.lean-lang.org`, 0 errors, 0 warnings, `Init` only); §35–47 queued for GitHub Actions CI gating |
 | **[`RoundSquare.lean`](RoundSquare.lean)** | **Historical Priority Baseline (Sections 1–31, 3,705 lines, 74 `#print axioms` checks).** Retained intact in the repository for timestamp priority. | CI confirmed (`0 sorry`, `0 axiom`, `Init` only) |
@@ -579,6 +601,9 @@ lake build
 lean RoundSquare_v21.lean
 pdflatex Logvinovich_v21.tex && pdflatex Logvinovich_v21.tex
 ~~~
+
+### Option C: Interactive Browser Exploration (GitHub Pages or Offline `index.html`)
+Open the live studio directly at **[https://dr-logvinovich.github.io/round-square/](https://dr-logvinovich.github.io/round-square/)** (or double-click [`index.html`](index.html) locally), confirm the green **`SELF-TEST 20/20 PASS`** SHA-256 badge in the header, and press **`D`** (or click **`▶ LAUNCH 6-ACT DEMO TOUR`**) to walk through all six interactive modules.
 
 ---
 
